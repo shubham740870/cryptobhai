@@ -1272,7 +1272,12 @@
    "last_price": 2049.0,
    "pnl_pct": -0.9139660155856152,
    "result_pct": null,
-   "closed_ts": null
+   "closed_ts": null,
+   "cop_best_r": -0.8888727970445031,
+   "cop_fired": {
+    "emg": 1797930375.7435822
+   },
+   "cop_prev_px": 1981.5
   },
   {
    "key": "XMR_FUTURES_1795834114",
