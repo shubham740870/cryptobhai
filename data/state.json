@@ -1,14 +1,14 @@
 {
  "early_alerts": {
   "BTC_LONG": "2026-12-01",
-  "ETH_LONG": "2026-12-21",
-  "SOL_LONG": "2026-12-20"
+  "ETH_LONG": "2026-12-22",
+  "SOL_LONG": "2026-12-22"
  },
  "last_top_post": 1797958884.038207,
  "last_daily": "2026-12-22",
  "last_weekly": "2026-12-21",
  "last_invest_monthly": "2026-12",
  "last_invest_weekly": "2026-W50",
- "last_invest_daily": "2026-12-22",
+ "last_invest_daily": "2026-12-23",
  "last_nse_open": "2026-12-11"
 }
