@@ -1371,7 +1371,12 @@
    "last_price": 13020.0,
    "pnl_pct": -3.676851372345935,
    "result_pct": null,
-   "closed_ts": null
+   "closed_ts": null,
+   "cop_best_r": -0.8736837728305371,
+   "cop_fired": {
+    "emg": 1798715582.2870576
+   },
+   "cop_prev_px": 12878.0
   },
   {
    "key": "SOL_FUTURES_1796462002",
