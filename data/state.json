@@ -1,8 +1,8 @@
 {
  "early_alerts": {
   "BTC_LONG": "2026-12-31",
-  "ETH_LONG": "2026-12-31",
-  "SOL_LONG": "2026-12-31"
+  "ETH_LONG": "2027-01-01",
+  "SOL_LONG": "2027-01-01"
  },
  "last_top_post": 1798743271.9765732,
  "last_daily": "2026-12-31",
